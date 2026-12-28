@@ -12,9 +12,7 @@ module.exports = {
         themes: [
             {
                 light: {
-                    ...require("daisyui/src/colors/themes")[
-                        "[data-theme=light]"
-                    ],
+                    ...require("daisyui/src/theming/themes")["light"],
                     primary: "#EF3B2D",
                     "primary-focus": "#FF3C2F",
                 },
